@@ -1,0 +1,6 @@
+{
+  "appId": "com.flinch.reloaded",
+  "appName": "Flinch Reloaded",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}
